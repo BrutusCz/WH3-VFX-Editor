@@ -47,8 +47,20 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - I recommend briging up the VFX higher, because trail automove + follow camera can you make dizzy close to the ground.
 - With effect selected we can use some of the VFX debug features. Bring it up by Debug -> VFX Debug or CTRL + SHIFT + R
 
-- Set up automove, now we can see the trail moving nicelly.
+- Set up automove, now we can see the trail moving nicelly. You can hold CTRL while crolling for smaller camera steps. You can also select loop so it moves only in one direction. You might noticed the black line of the VFX, that's dev's trick so the trail is more visible on againts white background.
 <img width="2560" height="1392" alt="image" src="https://github.com/user-attachments/assets/402bc5e5-edca-48b8-82d9-d58f82612e59" />
+
+- Open WH3 VFX Editor and I like to work like this. 
+- <img width="2560" height="1389" alt="image" src="https://github.com/user-attachments/assets/bfde3781-f001-49d7-b057-a9195e7d3f66" />
+
+- Since the really interesting changes happen in Library, we won't be editing Wrapper. Open with the app `wh_main_lib_trail_small_arm.xml`, you can check on the wrapper to see which emitters are really used, you can see that the effect uses only 100ms emitter from the library. 
+- <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/2e9d6e06-9788-43a1-8419-9641c0678ed7" />
+
+- First change will be ParticleLifeTime, this can be also edited in Wrapper and honestly. If you want to share the mod, it's best to do in there. You need to understand that in library, all effect using this will be affected. But in wrapper, only the `wh_main_weapon_trail_rifle` will be affected.
+<img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/cb7697e9-5fb3-45c6-a313-94ee7880520a" />
+
+
+
 
 
  
