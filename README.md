@@ -35,6 +35,10 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - Add toolbar for Basic, Camera and Entity creation (Visual). (Logical) is not needed for this.
 <img width="566" height="241" alt="image" src="https://github.com/user-attachments/assets/2968b752-f18d-46c5-b742-a9dddde01cca" />
 
+- Go to View -> Settings -> View 3D and make sure VFX settings is on Ultra.
+- <img width="460" height="882" alt="image" src="https://github.com/user-attachments/assets/3e3c539e-4d65-41f1-a676-bcceabd926aa" />
+
+
 - Select Battle or Battle Debug camera, now you will have similar controls like in game. Battle camera has height rescritons so it's nice to get you to the ground fast.
 <img width="208" height="225" alt="image" src="https://github.com/user-attachments/assets/b98110f6-fe67-4861-ae39-9fa818e1ce34" />
 
@@ -56,7 +60,7 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - Since the really interesting changes happen in Library, we won't be editing Wrapper. Open with the app `wh_main_lib_trail_small_arm.xml`, you can check on the wrapper to see which emitters are really used, you can see that the effect uses only 100ms emitter from the library. 
 - <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/2e9d6e06-9788-43a1-8419-9641c0678ed7" />
 
-- I realised that game Terry loads the original files, to load our modded ones we need to rename them. So rename both files, add suffix to both _mod, so `wh_main_weapon_trail_rifle_mod.xml` and `wh_main_lib_trail_small_arm_mod.xml`. Open the Wrapper and edit the path to library.
+- I realised that game Terry loads the original files, to load our modded ones we need to rename them. So rename both files, add suffix to both _mod, so `wh_main_weapon_trail_rifle_mod.xml` and `wh_main_lib_trail_small_arm_mod.xml`. Open the Wrapper and edit the path to library. Just be aware that futher screenshots still use non _mod files which terry ignores.
 <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/956118a9-cc5a-4407-9899-a2187ab5e15c" />
 
 - First change will be ParticleLifeTime, this can be also edited in Wrapper and honestly. If you want to share the mod, it's best to do in there. You need to understand that in library, all effect using this will be affected. But in wrapper, only the `wh_main_weapon_trail_rifle` will be affected.
