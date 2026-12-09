@@ -25,11 +25,11 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - Inside `Total War WARHAMMER III\data\vfx_desc.pack` (open with RPFM) you will find We need `wh_main_weapon_trail_rifle.xml` - Wrapper, inside the Wrapper you will find that it references `wh_main_lib_trail_small_arm` - it doesn't say .xml, but it's the xml file. Extract both into `Total War WARHAMMER III\data`, because the path to the VFX is `vfx/.xml` it will extract with same folder hiearchy, after extract it should something like this (backup is my own folder I backed up for this tutorial, ignore it):
 <img width="988" height="274" alt="image" src="https://github.com/user-attachments/assets/6159c3bf-2e56-4c79-8d59-eade19525767" />
 
-- If you installed Terry patches, start terry. You should be greated with Project Wizard, select new, prefab, as that is just simple small scene. Once in Terry, You will find in Terry under Debug -> VFX Reload and VFX Debug entires
+- If you installed Terry patches, start terry. You should be greated with Project Wizard, select new, prefab, as that is just simple small scene. If not, under File -> New you can make new map. The patches added under Debug -> VFX Reload and VFX Debug entires
 
 <img width="327" height="408" alt="image" src="https://github.com/user-attachments/assets/f71ab7f5-a4db-4f04-b5d9-d2dfcdbfa311" />
 
-- My Terry looks like this coz I customized it, it suprisingly powerful tool that doesn't sadly get much utilization from the community. It's fairly complicated to make your first working map for newbie. You can add toolbars in View -> Toolbar
+- My Terry looks like this coz I customized it, it's suprisingly powerful and polished tool that doesn't sadly get much utilization from the community. It's fairly complicated to make your first working map for newbie and map making is not very big for WH3, Attila map making tools are absolutelly terrible compared to WH3 Terry. You can add toolbars in View -> Toolbar
 <img width="2560" height="1392" alt="image" src="https://github.com/user-attachments/assets/37df2741-194f-44a3-a0e3-e146d4513407" />
 
 - Add toolbar for Basic, Camera and Entity creation (Visual). (Logical) is not needed for this.
