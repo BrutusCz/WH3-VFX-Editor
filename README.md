@@ -70,6 +70,16 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - Now to the feature I am really so happy with. On the left hiearchy tree select vs_cell_texture, there you can see highlighted the cell the effect uses. Something I could not wrap my head around ever without this app. Left click can move the cell, it's a bit tricky to get what you want, but if you tweak values long enough, I think you will start to understand how the cells work.
 - <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/cc6395de-bc06-43cd-adad-b1d1f16bebd3" />
 
+- Let's just click on this cell for testing.
+- <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/99766b30-49f4-44a3-a89c-dd15b9be3d46" />
+
+- Let's move on the vs_colour
+- <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/3e4f32f5-ca4c-4213-bfb5-cb4074923db1" />
+
+- You can click on group here, select lowest RPG as leader. So we don't have to do everything twice for min and max RGP. With some quick edits I made something like this.
+- <img width="2560" height="1384" alt="image" src="https://github.com/user-attachments/assets/fd621784-667c-4f09-a27c-60127ebf4fa6" />
+
+
 
 
 
