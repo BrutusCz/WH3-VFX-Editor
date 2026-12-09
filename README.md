@@ -15,7 +15,7 @@ How it works:
 - When the files you are working with in the VFX Editor are watched. When saved Terry automatically used Reload VFX so you see the effect automatically.
 
 What is effect library and wrapper?:
-- In game files the only difference is is constructor type. 1 for library and 2 for Wrapper. Library type .xml contains how the effect looks like, the Wrapper is used for using the effect from the libraries + some additional modifiers that can be added in wrapper as well to tweak the effect. It is important to use correct one so my app looks out for using correct one.
+- In game files the only difference is is construction_type. 1 for library and 2 for Wrapper. Library type .xml contains how the effect looks like, the Wrapper is used for using the effect from the libraries + some additional modifiers that can be added in wrapper as well to tweak the effect. It is important to use correct one so my app looks out for using correct one.
 <img width="1594" height="267" alt="image" src="https://github.com/user-attachments/assets/9b0b5330-e47f-46c6-910e-bd9bcb5047e0" />
 
 
