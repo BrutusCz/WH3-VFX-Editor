@@ -11,6 +11,9 @@ Everything is vibe coded with Codex via chat window. App was used and tested by 
 How it works:
 - It was designed to work with loose files at `steamapps\common\Total War WARHAMMER III\data\vfx` there you should have your VFX xmls located. It's where terry loads loads them.
 - In settings you will find destination to your Warhammer 3 installation, you need Assembly Kit intalled, that contains Terry - map editor.
+
+<img width="626" height="390" alt="image" src="https://github.com/user-attachments/assets/d85e2bda-b9c4-457f-8656-e9223b920c88" />
+
 - Install the patches, those are needed to unlock Terry's disabled feature - Reload VFX (Shortcut CTRL + R), and I added new feature VFX Debug (CTRL + SHIFT + R) with  Automove for trail testing and slowing down simulation.
 - The Terry patches allow for Intergration with the app. So you can press CTRL + R inside the app and it will use Reload VFX inside terry.
 - The files you are working with in the VFX Editor are watched. When saved Terry automatically used Reload VFX so you see the effect automatically.
