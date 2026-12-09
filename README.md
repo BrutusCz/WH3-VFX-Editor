@@ -56,8 +56,16 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - Since the really interesting changes happen in Library, we won't be editing Wrapper. Open with the app `wh_main_lib_trail_small_arm.xml`, you can check on the wrapper to see which emitters are really used, you can see that the effect uses only 100ms emitter from the library. 
 - <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/2e9d6e06-9788-43a1-8419-9641c0678ed7" />
 
+- I realised that game Terry loads the original files, to load our modded ones we need to rename them. So rename both files, add suffix to both _mod, so `wh_main_weapon_trail_rifle_mod.xml` and `wh_main_lib_trail_small_arm_mod.xml`. Open the Wrapper and edit the path to library.
+<img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/956118a9-cc5a-4407-9899-a2187ab5e15c" />
+
 - First change will be ParticleLifeTime, this can be also edited in Wrapper and honestly. If you want to share the mod, it's best to do in there. You need to understand that in library, all effect using this will be affected. But in wrapper, only the `wh_main_weapon_trail_rifle` will be affected.
+- You can group channels for easy edit of x_min and x_max since they have same values anyway. Let's change the value from 0.13 to 0.03, after saving you can see the terry window updated.
 <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/cb7697e9-5fb3-45c6-a313-94ee7880520a" />
+
+- Now to the feature I am really so happy with. On the left hiearchy tree select vs_cell_texture, there you can see highlighted the cell the effect uses. Something I could not wrap my head around ever without this app. Left click can move the cell, it's a bit tricky to get what you want, but if you tweak values long enough, I think you will start to understand how the cells work.
+- <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/cc6395de-bc06-43cd-adad-b1d1f16bebd3" />
+
 
 
 
