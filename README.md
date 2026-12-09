@@ -29,7 +29,8 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 
 <img width="327" height="408" alt="image" src="https://github.com/user-attachments/assets/f71ab7f5-a4db-4f04-b5d9-d2dfcdbfa311" />
 
-- My Terry looks like this coz I customized it, it's suprisingly powerful and polished tool that doesn't sadly get much utilization from the community. It's fairly complicated to make your first working map for newbie and map making is not very big for WH3, Attila map making tools are absolutelly terrible compared to WH3 Terry. You can add toolbars in View -> Toolbar
+- My Terry looks like this coz I customized it, it's suprisingly powerful and polished tool that doesn't sadly get much utilization from the community. It's fairly complicated to make your first working map for newbie and map making is not very big for WH3, Attila map making tools are absolutelly terrible compared to WH3 Terry.
+- You can add toolbars in View -> Toolbar
 <img width="2560" height="1392" alt="image" src="https://github.com/user-attachments/assets/37df2741-194f-44a3-a0e3-e146d4513407" />
 
 - Add toolbar for Basic, Camera and Entity creation (Visual). (Logical) is not needed for this.
