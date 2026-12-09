@@ -1,6 +1,6 @@
 - I just realised I only work with Ultra quality side of files and didn't test the low/med/high settings and if they even work correctly or how they were implemented.
 
-# WH3-VFX-Editor + Terry Intergration
+# WH3 VFX Editor + Terry Intergration
 Standalone VFX editor built on AssetEditor DN's VFX additions with patches for Terry for easy workflow and quick visual feedback.
 
 This is standalone version to which I added many features I needed and polish. It's basically glorified .xml editor that works with WH3's *.xml files
