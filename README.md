@@ -40,7 +40,7 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - <img width="460" height="882" alt="image" src="https://github.com/user-attachments/assets/3e3c539e-4d65-41f1-a676-bcceabd926aa" />
 
 
-- Select Battle or Battle Debug camera, now you will have similar controls like in game. Battle camera has height rescritons so it's nice to get you to the ground fast.
+- On the Basic Toolbar, select Battle or Battle Debug camera, now you will have similar controls like in game. Battle camera has height rescritons so it's nice to get you to the ground fast.
 <img width="208" height="225" alt="image" src="https://github.com/user-attachments/assets/b98110f6-fe67-4861-ae39-9fa818e1ce34" />
 
 - On the Entity Creation (Visual) toolbar select VFX. Also can be done via Tools -> Entity Creation (Visual) -> Create VFX
