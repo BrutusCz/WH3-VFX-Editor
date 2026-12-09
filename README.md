@@ -41,7 +41,7 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - On the Entity Creation (Visual) toolbar select VFX. Also can be done via Tools -> Entity Creation (Visual) -> Create VFX
 - That should bring up Tool Properties window where you can select the VFX. Here you can place the VFX to get visual feedback on our changes. You can find here `wh_main_weapon_trail_rifle`, place it.
 
-- On basic toolbar you can also find View types to show the selection boxes.
+- On basic toolbar you can also find View types to show the selection boxes. The left one hides them.
 - <img width="1000" height="802" alt="image" src="https://github.com/user-attachments/assets/26889e64-cd5c-46ef-9fba-48b32cbe6802" />
 
 - I recommend briging up the VFX higher, because trail automove + follow camera can you make dizzy close to the ground.
