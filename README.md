@@ -25,17 +25,30 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - Inside `Total War WARHAMMER III\data\vfx_desc.pack` (open with RPFM) you will find We need `wh_main_weapon_trail_rifle.xml` - Wrapper, inside the Wrapper you will find that it references `wh_main_lib_trail_small_arm` - it doesn't say .xml, but it's the xml file. Extract both into `Total War WARHAMMER III\data`, because the path to the VFX is `vfx/.xml` it will extract with same folder hiearchy, after extract it should something like this (backup is my own folder I backed up for this tutorial, ignore it):
 <img width="988" height="274" alt="image" src="https://github.com/user-attachments/assets/6159c3bf-2e56-4c79-8d59-eade19525767" />
 
-- If you installed Terry patches, start terry. You should be greated with Project Wizard, select new, prefab, as that is just simple small scene.
+- If you installed Terry patches, start terry. You should be greated with Project Wizard, select new, prefab, as that is just simple small scene. Once in Terry, You will find in Terry under Debug -> VFX Reload and VFX Debug entires
 
 <img width="327" height="408" alt="image" src="https://github.com/user-attachments/assets/f71ab7f5-a4db-4f04-b5d9-d2dfcdbfa311" />
 
 - My Terry looks like this coz I customized it, it suprisingly powerful tool that doesn't sadly get much utilization from the community. It's fairly complicated to make your first working map for newbie. You can add toolbars in View -> Toolbar
 <img width="2560" height="1392" alt="image" src="https://github.com/user-attachments/assets/37df2741-194f-44a3-a0e3-e146d4513407" />
 
-- Add toolbar for Camera and Entity creation (Visual)
+- Add toolbar for Basic, Camera and Entity creation (Visual). (Logical) is not needed for this.
 <img width="566" height="241" alt="image" src="https://github.com/user-attachments/assets/2968b752-f18d-46c5-b742-a9dddde01cca" />
 
-- Select Battle Debug camera, now you will have similar controls like in game.
+- Select Battle or Battle Debug camera, now you will have similar controls like in game. Battle camera has height rescritons so it's nice to get you to the ground fast.
 <img width="208" height="225" alt="image" src="https://github.com/user-attachments/assets/b98110f6-fe67-4861-ae39-9fa818e1ce34" />
 
+- On the Entity Creation (Visual) toolbar select VFX. Also can be done via Tools -> Entity Creation (Visual) -> Create VFX
+- That should bring up Tool Properties window where you can select the VFX. Here you can place the VFX to get visual feedback on our changes. You can find here `wh_main_weapon_trail_rifle`, place it.
 
+- On basic toolbar you can also find View types to show the selection boxes.
+- <img width="1000" height="802" alt="image" src="https://github.com/user-attachments/assets/26889e64-cd5c-46ef-9fba-48b32cbe6802" />
+
+- I recommend briging up the VFX higher, because trail automove + follow camera can you make dizzy close to the ground.
+- With effect selected we can use some of the VFX debug features. Bring it up by Debug -> VFX Debug or CTRL + SHIFT + R
+
+- Set up automove, now we can see the trail moving nicelly.
+<img width="2560" height="1392" alt="image" src="https://github.com/user-attachments/assets/402bc5e5-edca-48b8-82d9-d58f82612e59" />
+
+
+ 
