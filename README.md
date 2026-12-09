@@ -28,10 +28,13 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - If you installed Terry patches, start terry. You should be greated with Project Wizard, select new, prefab, as that is just simple small scene.
 
 <img width="327" height="408" alt="image" src="https://github.com/user-attachments/assets/f71ab7f5-a4db-4f04-b5d9-d2dfcdbfa311" />
+
 - My Terry looks like this coz I customized it, it suprisingly powerful tool that doesn't sadly get much utilization from the community. It's fairly complicated to make your first working map for newbie. You can add toolbars in View -> Toolbar
 <img width="2560" height="1392" alt="image" src="https://github.com/user-attachments/assets/37df2741-194f-44a3-a0e3-e146d4513407" />
+
 - Add toolbar for Camera and Entity creation (Visual)
 <img width="566" height="241" alt="image" src="https://github.com/user-attachments/assets/2968b752-f18d-46c5-b742-a9dddde01cca" />
+
 - Select Battle Debug camera, now you will have similar controls like in game.
 <img width="208" height="225" alt="image" src="https://github.com/user-attachments/assets/b98110f6-fe67-4861-ae39-9fa818e1ce34" />
 
