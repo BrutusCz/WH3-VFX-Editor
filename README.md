@@ -82,7 +82,7 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - Let's now get it into our game and test it. This is a bit akward because the the _mod renaming. I now realise this is not the most practical. I developed this tool to make new VFX, not to edit vanilla ones. I do ofc use vanilla effect or build on them. But I copy the emitters to my effects to edit them. For simplicaity. Let's remove the siffix _mod suffix now. And also remove it from wrapper. Make quick VFX mod with RPFM. You can just right click on the mod name in tree, add folder and click on VFX folder.
 - <img width="474" height="228" alt="image" src="https://github.com/user-attachments/assets/ace62011-bf87-4789-8af1-f2a97f00f2ad" />
 
--And there it is in game:
+- And there it is in game:
 <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/6e5e76c0-2454-4644-90e6-b5db594465ff" />
 
 - This is just set up guide for start. But you can spend hours making one VFX or even dozens. For example this is WIP mod's explosion impact effect for I made for mortars. I can hope only that the app/program works well enough for you. I didn't test all types of vfx modding yet and also not those quality settings. With PoE2 behind the corner... there won't be much productivity in month or two for me.
