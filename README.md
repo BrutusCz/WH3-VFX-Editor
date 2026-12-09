@@ -73,7 +73,7 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - Let's just click on this cell for testing.
 - <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/99766b30-49f4-44a3-a89c-dd15b9be3d46" />
 
-- Let's move on the vs_colour
+- Let's move on the vs_colour, this tab is something I designed with AI probably the longest, a lot of needed to be done for something easy, intuitive and quick to use. Instead of just editing numbers you can see in the expanded view.
 - <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/3e4f32f5-ca4c-4213-bfb5-cb4074923db1" />
 
 - You can click on group here, select lowest RPG as leader. So we don't have to do everything twice for min and max RGP. With some quick edits I made something like this.
