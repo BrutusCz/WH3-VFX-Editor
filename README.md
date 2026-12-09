@@ -71,7 +71,7 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - You can group channels for easy edit of x_min and x_max since they have same values anyway. Let's change the value from 0.13 to 0.03, after saving you can see the terry window updated.
 <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/cb7697e9-5fb3-45c6-a313-94ee7880520a" />
 
-- Now to the feature I am really so happy with. On the left hiearchy tree select vs_cell_texture, there you can see highlighted the cell the effect uses. Something I could not wrap my head around ever without this app. Left click can move the cell, it's a bit tricky to get what you want, but if you tweak values long enough, I think you will start to understand how the cells work.
+- Now to the feature I am really so happy with. On the left hiearchy tree select vs_cell_texture, there you can see highlighted the cell the effect uses. Something I could not wrap my head around ever without this app. Left click can move the cell, it's a bit tricky to get what you want, but if you tweak values long enough, I think you will start to understand how the cells work. Futher edits also are done with values above the picture. Clicking only moves the box.
 - <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/cc6395de-bc06-43cd-adad-b1d1f16bebd3" />
 
 - Let's just click on this cell for testing.
