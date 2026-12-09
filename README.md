@@ -37,7 +37,7 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 <img width="566" height="241" alt="image" src="https://github.com/user-attachments/assets/2968b752-f18d-46c5-b742-a9dddde01cca" />
 
 - Go to View -> Settings -> View 3D and make sure VFX settings is on Ultra.
-- <img width="460" height="882" alt="image" src="https://github.com/user-attachments/assets/3e3c539e-4d65-41f1-a676-bcceabd926aa" />
+<img width="460" height="882" alt="image" src="https://github.com/user-attachments/assets/3e3c539e-4d65-41f1-a676-bcceabd926aa" />
 
 
 - On the Basic Toolbar, select Battle or Battle Debug camera, now you will have similar controls like in game. Battle camera has height rescritons so it's nice to get you to the ground fast.
@@ -47,7 +47,7 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - That should bring up Tool Properties window where you can select the VFX. Here you can place the VFX to get visual feedback on our changes. You can find here `wh_main_weapon_trail_rifle`, place it.
 
 - On basic toolbar you can also find View types to show the selection boxes. The left one hides them.
-- <img width="1000" height="802" alt="image" src="https://github.com/user-attachments/assets/26889e64-cd5c-46ef-9fba-48b32cbe6802" />
+<img width="1000" height="802" alt="image" src="https://github.com/user-attachments/assets/26889e64-cd5c-46ef-9fba-48b32cbe6802" />
 
 - I recommend briging up the VFX higher, because trail automove + follow camera can you make dizzy close to the ground.
 - With effect selected we can use some of the VFX debug features. Bring it up by Debug -> VFX Debug or CTRL + SHIFT + R
@@ -63,6 +63,9 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 
 - I realised that game Terry loads the original files, to load our modded ones we need to rename them. So rename both files, add suffix to both _mod, so `wh_main_weapon_trail_rifle_mod.xml` and `wh_main_lib_trail_small_arm_mod.xml`. Open the Wrapper and edit the path to library. Just be aware that futher screenshots still use non _mod files which terry ignores.
 <img width="1309" height="1378" alt="image" src="https://github.com/user-attachments/assets/956118a9-cc5a-4407-9899-a2187ab5e15c" />
+
+- Also select the VFX inside the terry and rename it.
+<img width="440" height="91" alt="image" src="https://github.com/user-attachments/assets/8f176afd-74c8-45a1-bbec-0954d9fe3081" />
 
 - First change will be ParticleLifeTime, this can be also edited in Wrapper and honestly. If you want to share the mod, it's best to do in there. You need to understand that in library, all effect using this will be affected. But in wrapper, only the `wh_main_weapon_trail_rifle` will be affected.
 - You can group channels for easy edit of x_min and x_max since they have same values anyway. Let's change the value from 0.13 to 0.03, after saving you can see the terry window updated.
