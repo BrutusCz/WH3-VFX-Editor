@@ -92,7 +92,7 @@ Small guide to simple VFX edit: (I will use bullet trail as example, it touched 
 - And there it is in game:
 <img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/6e5e76c0-2454-4644-90e6-b5db594465ff" />
 
-- This is just set up guide for start. But you can spend hours making one VFX or even dozens. For example this is WIP mod's explosion impact effect for I made for mortars. I can hope only that the app/program works well enough for you. I didn't test all types of vfx modding yet and also not those quality settings. With PoE2 behind the corner... there won't be much productivity in month or two for me.
+- This is just set up guide for start. But you can spend hours making one VFX or even dozens. For example this is WIP mod's explosion impact effect for I made for mortars. I can hope only that the app/program works well enough for you. I didn't test all types of vfx modding yet and also not those quality settings. With PoE2 behind the corner... there won't be much productivity for month or two for me.
 Video link: https://github.com/user-attachments/assets/59d67248-7fb3-435f-bcf4-5551a3b07829
 
 
